@@ -44,7 +44,7 @@ collaboration for active research projects
 :::{important}
 We use [this slide deck][slides] when we present this workshop.
 
-[slides]: https://docs.google.com/presentation/d/1uez0jDi5itswL6La3hj9DUucjNR30EKLCeh8KIzK2WA/edit?usp=sharing
+[slides]: https://docs.google.com/presentation/d/1IhYsplJyLa4LpVgh1lMU2mJYDwGPYPjN3JriiqiP9t0/edit?usp=sharing
 
 <!--
 The entire workshop is summarized by [this cheat sheet][cheat].
